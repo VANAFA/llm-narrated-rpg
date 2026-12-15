@@ -2,6 +2,8 @@
 
 A DOS-style chat RPG UI built with Vite + React.
 
+Paper: [`paper_noob.pdf`](paper_noob.pdf) · Poster: [`poster_noob.pdf`](poster_noob.pdf)
+
 ## Features
 
 - Green terminal aesthetic using `#33ff00`
